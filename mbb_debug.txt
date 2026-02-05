@@ -1,0 +1,20 @@
+--- Card 0 ---
+6 GB data 49 pr. måned Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 1 ---
+50 GB data 99 pr. måned Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 2 ---
+200 GB data 149 pr. måned Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 3 ---
+1000 GB data 199 pr. måned Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+

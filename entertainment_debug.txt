@@ -1,0 +1,30 @@
+--- Card 0 ---
+Rejseklar med 35 GB i EU Fri tale 85 GB data 99 ,- (1. md.) 179 pr. måned Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration offset-additional-small">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"action...
+
+--- Card 1 ---
+Rejseklar med 15 GB i EU Fri tale 15 GB data 89 ,- (1. md.) 139 pr. måned Fri SMS/MMS Inkl. 5G Gratis oprettelse Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 2 ---
+Rejseklar med 30 GB i EU Fri tale 45 GB data 79 ,- (1. md.) 129 pr. måned Fri SMS/MMS Inkl. 5G Gratis oprettelse Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 3 ---
+Rejseklar med 35 GB i EU Fri tale 65 GB data 99 ,- (1. md.) 179 pr. måned Fri SMS/MMS Inkl. 5G Gratis oprettelse Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 4 ---
+Rejseklar med 40 GB i EU Fri tale 70 GB data 99 ,- (1. md.) 199 pr. måned Fri SMS/MMS Inkl. 5G Gratis oprettelse Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+
+--- Card 5 ---
+Rejseklar med 30 GB i EU Fri tale 85 GB data 89 ,- (1. md.) 139 pr. måned Fri SMS/MMS Inkl. 5G Gratis oprettelse Læs mere
+HTML Snippet: <div class="card card--product text--no-decoration">
+<a class="text--no-decoration tracking--initialized" data-datalayer='[{"event":"productClick","ecommerce":{"click":{"actionField":{"list":"productL...
+

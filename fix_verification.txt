@@ -1,0 +1,8 @@
+Found 5 plans.
+- Oister Fri Tale 40 Data | 99.0
+- Oister 5 Tale 5 Data | 59.0
+- Oister Fri Tale 60 Data | 109.0
+- Oister Fri Tale Fri Data | 199.0
+- Oister Fri Tale Fri Data (inkl. Samsung Galaxy A36 (Værdi 3.320,-)) | 219.0
+
+SUCCESS: Both Fri/Fri variants found.

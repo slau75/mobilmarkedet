@@ -1,0 +1,6 @@
+Found 5 elements with 'div.card--product'
+Card 0: Voice='Fri' Data='40'
+Card 1: Voice='5' Data='5'
+Card 2: Voice='Fri' Data='60'
+Card 3: Voice='Fri' Data='Fri'
+Card 4: Voice='Fri' Data='Fri'

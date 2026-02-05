@@ -1,0 +1,8 @@
+Running verification...
+Found 4 plans:
+- Oister Fri Tale 40 Data | 40 GB
+- Oister 5 Tale 5 Data | 5 GB
+- Oister Fri Tale 60 Data | 60 GB
+- Oister Fri Tale Fri Data | 9999 GB
+
+RESULT: FOUND

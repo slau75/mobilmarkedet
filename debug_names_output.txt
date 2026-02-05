@@ -1,0 +1,6 @@
+Found 5 cards.
+Card 0: Generated Name: 'Oister Fri Tale 40 Data' | Punchline: ''
+Card 1: Generated Name: 'Oister 5 Tale 5 Data' | Punchline: ''
+Card 2: Generated Name: 'Oister Fri Tale 60 Data' | Punchline: ''
+Card 3: Generated Name: 'Oister Fri Tale Fri Data' | Punchline: ''
+Card 4: Generated Name: 'Oister Fri Tale Fri Data' | Punchline: ''

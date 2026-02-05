@@ -1,0 +1,20 @@
+Counts:
+Mobile: 0
+Internet: 2
+MBB: 4
+Entertainment: 6
+Price History Records: 18
+
+--- All Plans ---
+[internet] Oister 4G Internet | 2000 GB | 179.0 kr.
+[internet] Oister 5G Internet | 9999 GB | 199.0 kr.
+[mobile_broadband] Oister MBB 6 GB | 6 GB | 49.0 kr.
+[mobile_broadband] Oister MBB 50 GB | 50 GB | 99.0 kr.
+[mobile_broadband] Oister MBB 200 GB | 200 GB | 149.0 kr.
+[mobile_broadband] Oister MBB 1000 GB | 1000 GB | 199.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 85 Data | 85 GB | 179.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 15 Data (+90 mio. musiknumre!) | 15 GB | 139.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 45 Data (Inkl. Podimo Podcast) | 45 GB | 129.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 65 Data (Første måned til 99,-) | 65 GB | 179.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 70 Data (Første måned til 99,-) | 70 GB | 199.0 kr.
+[mobile_entertainment] Oistertainment Fri Tale 85 Data (Med reklamer) | 85 GB | 139.0 kr.
